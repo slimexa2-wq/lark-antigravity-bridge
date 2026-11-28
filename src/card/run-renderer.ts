@@ -25,7 +25,9 @@ export interface RunCardRenderOptions {
 }
 
 export function renderCard(state: RunState, options: RunCardRenderOptions = {}): object {
-  return renderRichCard(state, options);
+  if (options.richCard) {
+    return renderRichCard(state, options);
+  }
   const elements: object[] = [];
 
   if (state.reasoning.content) {

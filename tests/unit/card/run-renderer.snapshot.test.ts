@@ -89,7 +89,13 @@ describe('run card renderer snapshots', () => {
     const card = renderCard(initialState, {
       signCallback: (action) => `token-for-${action}`,
     }) as {
-      body?: { elements?: Array<{ tag?: string; behaviors?: Array<{ value?: Record<string, unknown> }> }> };
+      body?: {
+        elements?: Array<{
+          tag?: string;
+          actions?: Array<{ behaviors?: Array<{ value?: Record<string, unknown> }> }>;
+          behaviors?: Array<{ value?: Record<string, unknown> }>;
+        }>;
+      };
     };
     const action = card.body?.elements?.find((element) => element.tag === 'action');
     const button = action?.actions?.[0];

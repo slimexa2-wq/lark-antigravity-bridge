@@ -75,20 +75,25 @@ _运行中…_",
         "text_size": "notation",
       },
       {
-        "behaviors": [
+        "actions": [
           {
-            "type": "callback",
-            "value": {
-              "cmd": "stop",
+            "behaviors": [
+              {
+                "type": "callback",
+                "value": {
+                  "cmd": "stop",
+                },
+              },
+            ],
+            "tag": "button",
+            "text": {
+              "content": "⏹ 终止",
+              "tag": "plain_text",
             },
+            "type": "danger",
           },
         ],
-        "tag": "button",
-        "text": {
-          "content": "⏹ 终止",
-          "tag": "plain_text",
-        },
-        "type": "danger",
+        "tag": "action",
       },
     ],
   },
@@ -139,6 +144,27 @@ exports[`run card renderer snapshots > collapses consecutive tools while preserv
         "padding": "8px 8px 8px 8px",
         "tag": "collapsible_panel",
         "vertical_spacing": "8px",
+      },
+      {
+        "actions": [
+          {
+            "behaviors": [
+              {
+                "type": "callback",
+                "value": {
+                  "cmd": "undo",
+                },
+              },
+            ],
+            "tag": "button",
+            "text": {
+              "content": "↩️ 一键撤回",
+              "tag": "plain_text",
+            },
+            "type": "default",
+          },
+        ],
+        "tag": "action",
       },
     ],
   },
@@ -194,20 +220,25 @@ exports[`run card renderer snapshots > renders active and completed thinking 1`]
         "text_size": "notation",
       },
       {
-        "behaviors": [
+        "actions": [
           {
-            "type": "callback",
-            "value": {
-              "cmd": "stop",
+            "behaviors": [
+              {
+                "type": "callback",
+                "value": {
+                  "cmd": "stop",
+                },
+              },
+            ],
+            "tag": "button",
+            "text": {
+              "content": "⏹ 终止",
+              "tag": "plain_text",
             },
+            "type": "danger",
           },
         ],
-        "tag": "button",
-        "text": {
-          "content": "⏹ 终止",
-          "tag": "plain_text",
-        },
-        "type": "danger",
+        "tag": "action",
       },
     ],
   },
@@ -261,6 +292,27 @@ exports[`run card renderer snapshots > renders active and completed thinking 2`]
         "content": "final answer",
         "tag": "markdown",
       },
+      {
+        "actions": [
+          {
+            "behaviors": [
+              {
+                "type": "callback",
+                "value": {
+                  "cmd": "undo",
+                },
+              },
+            ],
+            "tag": "button",
+            "text": {
+              "content": "↩️ 一键撤回",
+              "tag": "plain_text",
+            },
+            "type": "default",
+          },
+        ],
+        "tag": "action",
+      },
     ],
   },
   "config": {
@@ -282,6 +334,27 @@ exports[`run card renderer snapshots > renders done, error, interrupted, and idl
         "content": "_（未返回内容）_",
         "tag": "markdown",
         "text_size": "notation",
+      },
+      {
+        "actions": [
+          {
+            "behaviors": [
+              {
+                "type": "callback",
+                "value": {
+                  "cmd": "undo",
+                },
+              },
+            ],
+            "tag": "button",
+            "text": {
+              "content": "↩️ 一键撤回",
+              "tag": "plain_text",
+            },
+            "type": "default",
+          },
+        ],
+        "tag": "action",
       },
     ],
   },
@@ -396,20 +469,25 @@ exports[`run card renderer snapshots > renders initial running state 1`] = `
         "text_size": "notation",
       },
       {
-        "behaviors": [
+        "actions": [
           {
-            "type": "callback",
-            "value": {
-              "cmd": "stop",
+            "behaviors": [
+              {
+                "type": "callback",
+                "value": {
+                  "cmd": "stop",
+                },
+              },
+            ],
+            "tag": "button",
+            "text": {
+              "content": "⏹ 终止",
+              "tag": "plain_text",
             },
+            "type": "danger",
           },
         ],
-        "tag": "button",
-        "text": {
-          "content": "⏹ 终止",
-          "tag": "plain_text",
-        },
-        "type": "danger",
+        "tag": "action",
       },
     ],
   },
@@ -502,20 +580,25 @@ _运行中…_",
         "text_size": "notation",
       },
       {
-        "behaviors": [
+        "actions": [
           {
-            "type": "callback",
-            "value": {
-              "cmd": "stop",
+            "behaviors": [
+              {
+                "type": "callback",
+                "value": {
+                  "cmd": "stop",
+                },
+              },
+            ],
+            "tag": "button",
+            "text": {
+              "content": "⏹ 终止",
+              "tag": "plain_text",
             },
+            "type": "danger",
           },
         ],
-        "tag": "button",
-        "text": {
-          "content": "⏹ 终止",
-          "tag": "plain_text",
-        },
-        "type": "danger",
+        "tag": "action",
       },
     ],
   },
@@ -573,6 +656,27 @@ pwd
         "tag": "collapsible_panel",
         "vertical_spacing": "8px",
       },
+      {
+        "actions": [
+          {
+            "behaviors": [
+              {
+                "type": "callback",
+                "value": {
+                  "cmd": "undo",
+                },
+              },
+            ],
+            "tag": "button",
+            "text": {
+              "content": "↩️ 一键撤回",
+              "tag": "plain_text",
+            },
+            "type": "default",
+          },
+        ],
+        "tag": "action",
+      },
     ],
   },
   "config": {
@@ -625,6 +729,27 @@ ENOENT
         "padding": "8px 8px 8px 8px",
         "tag": "collapsible_panel",
         "vertical_spacing": "8px",
+      },
+      {
+        "actions": [
+          {
+            "behaviors": [
+              {
+                "type": "callback",
+                "value": {
+                  "cmd": "undo",
+                },
+              },
+            ],
+            "tag": "button",
+            "text": {
+              "content": "↩️ 一键撤回",
+              "tag": "plain_text",
+            },
+            "type": "default",
+          },
+        ],
+        "tag": "action",
       },
     ],
   },
