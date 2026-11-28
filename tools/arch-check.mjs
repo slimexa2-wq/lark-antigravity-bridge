@@ -6,7 +6,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const errors = [];
 
 // 1. Root hygiene & lockfile SSOT
-for (const forbidden of ['package-lock.json', 'fix.diff', 'update.py', 'plan.md']) {
+for (const forbidden of ['package-lock.json', 'fix.diff', 'update.py', 'plan.md', 'ultra_modules', 'tests/ultra_modules']) {
   if (fs.existsSync(path.join(root, forbidden))) {
     errors.push(`Forbidden root artifact (SSOT/hygiene): ${forbidden}`);
   }
