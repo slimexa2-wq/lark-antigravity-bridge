@@ -42,8 +42,9 @@
     "test:unit": "vitest run tests/unit --passWithNoTests",
     "test:integration": "vitest run tests/integration --passWithNoTests",
     "test:process": "vitest run tests/process --passWithNoTests",
-    "ci:local": "git diff --check && pnpm test && pnpm typecheck && pnpm build",
-    "ci:platform": "pnpm test && pnpm typecheck && pnpm build",
+    "arch:check": "node tools/arch-check.mjs",
+    "ci:local": "git diff --check && pnpm arch:check && pnpm test && pnpm typecheck && pnpm build",
+    "ci:platform": "pnpm arch:check && pnpm test && pnpm typecheck && pnpm build",
     "prepare": "npm run build",
     "prepublishOnly": "pnpm typecheck && pnpm build"
   },

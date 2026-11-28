@@ -1,6 +1,6 @@
 import pkg from '../../package.json';
 import { startChannel as realStartChannel, type BridgeChannel } from '../bot/channel';
-import type { Controls } from '../commands';
+import type { Controls } from '../commands/controls';
 import type { AppPaths } from '../config/app-paths';
 import { isComplete, type AppConfig } from '../config/schema';
 import type { AgentKind, ProfileConfig } from '../config/profile-schema';
@@ -44,15 +44,8 @@ export interface SupervisorOptions {
   runPreflight?: boolean;
 }
 
-export interface ManagedStatus {
-  profile: string;
-  agentKind: AgentKind;
-  online: boolean;
-  pid: number;
-  startedAt?: string;
-  botName?: string;
-  appId?: string;
-}
+import type { ManagedStatus } from './status-types';
+export type { ManagedStatus } from './status-types';
 
 /**
  * One profile's live bridge inside the supervisor. Owns its locks, registry

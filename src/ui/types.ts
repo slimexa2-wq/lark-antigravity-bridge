@@ -1,8 +1,8 @@
 import type { LarkChannel } from '@larksuite/channel';
 import type { KnownChat } from '../bot/lark-info';
 import type { MutableProfileState } from '../config/config-ops';
-import type { Controls } from '../commands';
-import type { ManagedStatus } from '../runtime/supervisor';
+import type { Controls } from '../commands/controls';
+import type { ManagedStatus } from '../runtime/status-types';
 
 /**
  * The live per-profile runtime the console edits. The supervisor's `Controls`
